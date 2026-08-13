@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=PseudocodePy
+GenericName=IDE de pseudocódigo
+Comment=IDE educacional de pseudocódigo compatível com VisualG
+Exec=/opt/PseudocodePy/PseudocodePy
+Icon=/opt/PseudocodePy/resources/icons/logo.svg
+Terminal=false
+Categories=Education;Development;IDE;
+Keywords=visualg;algoritmo;pseudocodigo;programacao;logica;
+StartupNotify=true
+StartupWMClass=PseudocodePy

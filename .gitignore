@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Sistema
+.DS_Store

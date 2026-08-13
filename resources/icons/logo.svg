@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#0e639c"/>
+  <path d="M20 18v28l24-14z" fill="#ffffff"/>
+  <text x="32" y="52" font-family="sans-serif" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">VisualG</text>
+</svg>
